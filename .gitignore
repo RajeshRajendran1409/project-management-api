@@ -1,0 +1,39 @@
+# ==========================================
+# Maven Build Outputs
+# ==========================================
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# ==========================================
+# IntelliJ IDEA Files
+# ==========================================
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# ==========================================
+# VS Code / Eclipse (if opened elsewhere)
+# ==========================================
+.vscode/
+.classpath
+.project
+.settings/
+
+# ==========================================
+# Environment & Secret Overrides
+# ==========================================
+.env
+*.env
+application-local.properties
+application-prod.properties
+
+# ==========================================
+# Logs & OS Temporary Files
+# ==========================================
+*.log
+.DS_Store
+Thumbs.db
